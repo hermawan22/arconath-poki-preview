@@ -1,0 +1,26 @@
+{
+  "stations": {
+    "calico-cat-soup-cauldron": [
+      "art/stations/station-calico-cat-soup-cauldron-t0.webp",
+      "art/stations/station-calico-cat-soup-cauldron-t0.webp",
+      "art/stations/station-calico-cat-soup-cauldron-t0.webp",
+      "art/stations/station-calico-cat-soup-cauldron-t0.webp"
+    ]
+  },
+  "grounds": {},
+  "props": [],
+  "$meta": {
+    "generator": "tools/asset-pipeline/process.py",
+    "stationAnchor": [
+      0.5,
+      0.92
+    ],
+    "stationFootprintWidthPx": 445,
+    "stationCanvasPx": 512,
+    "library": {
+      "chars": {
+        "char-mochi-classic-whites": "art/chars/char-mochi-classic-whites.webp"
+      }
+    }
+  }
+}
